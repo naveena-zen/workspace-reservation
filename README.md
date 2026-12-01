@@ -2,7 +2,7 @@
 
 A simple workspace reservation platform built with **Node.js + Express + MongoDB** (backend) and a single **HTML file** with inline CSS/JS (frontend).
 
-## 📁 Project Structure
+## Project Structure
 
 ```
 workspace-booking/
