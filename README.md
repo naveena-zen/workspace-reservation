@@ -37,7 +37,7 @@ On first run, 6 sample spaces are seeded automatically into the database.
 
 ---
 
-## ✨ Features
+## Features
 
 - **Spaces Tab** — Browse all available workspaces with type, capacity, amenities, and pricing
 - **Book a Space Tab** — Select a space, pick date/time, enter your details and confirm
