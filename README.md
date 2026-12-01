@@ -43,7 +43,7 @@ On first run, 6 sample spaces are seeded automatically into the database.
 - **Book a Space Tab** — Select a space, pick date/time, enter your details and confirm
 - **My Bookings Tab** — Enter your email to view your bookings and cancel if needed
 
-## 🔌 API Endpoints
+## API Endpoints
 
 | Method | Endpoint | Description |
 |--------|----------|-------------|
