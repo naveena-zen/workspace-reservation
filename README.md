@@ -11,7 +11,7 @@ workspace-booking/
 └── README.md
 ```
 
-## 🚀 Getting Started
+## Getting Started
 
 ### 1. Install Dependencies
 ```bash
