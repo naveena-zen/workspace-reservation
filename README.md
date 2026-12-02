@@ -52,7 +52,7 @@ On first run, 6 sample spaces are seeded automatically into the database.
 | GET | `/api/bookings?email=` | Get bookings by email |
 | DELETE | `/api/bookings/:id` | Cancel a booking |
 
-## 🏷️ Space Types
+## Space Types
 - 🖥️ **Hot Desk** — Open desks, hourly rate from $5/hr
 - 🚪 **Private Booth** — Quiet focus booths, from $10/hr
 - 🗓️ **Meeting Room** — Group rooms with AV equipment, from $18/hr
